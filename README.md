@@ -10,28 +10,6 @@ A flexible input component with validation states, multiple variants, and access
 ### DataTable
 A data table component with sorting, row selection, and loading states.
 
-## Getting Started
-
-1. Install dependencies:
-\`\`\`bash
-npm install
-\`\`\`
-
-2. Run the development server:
-\`\`\`bash
-npm run dev
-\`\`\`
-
-3. Run Storybook:
-\`\`\`bash
-npm run storybook
-\`\`\`
-
-4. Run tests:
-\`\`\`bash
-npm test
-\`\`\`
-
 ## Project Structure
 
 \`\`\`
